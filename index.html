@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📘 Smart Study Planner</h1>
+
+  <!-- Homepage with Default Tasks -->
+  <div class="task-container" id="taskContainer">
+    <div class="task-card">
+      <h3>Mathematics</h3>
+      <p>Topic: Algebra</p>
+      <p>Deadline: Tomorrow</p>
+    </div>
+    <div class="task-card">
+      <h3>Science</h3>
+      <p>Topic: Photosynthesis</p>
+      <p>Deadline: Today</p>
+    </div>
+  </div>
+
+  <!-- Add Task Section -->
+  <div class="add-task">
+    <h2>Add New Task</h2>
+    <input type="text" id="subject" placeholder="Enter Subject">
+    <input type="text" id="topic" placeholder="Enter Topic">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+  </div>
+
+  <!-- Calendar -->
+  <h2 style="text-align:center;">Weekly Planner</h2>
+  <div class="calendar">
+    <div class="day">Mon</div>
+    <div class="day">Tue</div>
+    <div class="day">Wed</div>
+    <div class="day">Thu</div>
+    <div class="day">Fri</div>
+    <div class="day">Sat</div>
+    <div class="day">Sun</div>
+  </div>
+
+  <!-- Progress -->
+  <div class="progress">
+    <h2>Study Progress</h2>
+    <progress id="progressBar" value="40" max="100"></progress>
+    <p id="progressText">40% Completed</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
